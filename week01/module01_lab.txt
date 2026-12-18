@@ -1,0 +1,86 @@
+MODULE 01 LAB
+
+EXERCISE 1 
+
+Full path: /Users/student/Downloads/example.zip
+
+Root: /
+
+Directory chain: Users/student/Downloads/
+
+Filename: example.zip
+
+Extension: .zip
+
+EXERCISE 2
+
+  Attached on Canvas (see folder_screenshot.webp)
+
+EXERCISE 3 
+
+CPU- The control center that everything runs through 
+
+RAM- Quick but short term memory used to do work 
+Storage- Long term memory, but much slower 
+
+File - A collection of information that is saved on a computer.
+
+Directory-Holds the files Path-the location of a file or directory
+
+Extension - The ending of a filename, such as .pdf or .csv, that identifies the type of file.
+
+Program - A set of instructions that tells a computer what to do.
+
+Interpreter - A program that reads and executes code.
+
+EXERCISE 4 
+
+1. Entering a lot of information into Excel and organizing the cells can take me around 15 minutes. This could be automated because a program could enter and organize the data for me.
+
+2. Creating charts from a large amount of data can take me about 20 minutes. This could be automated because a program could use the data to create the charts automatically.
+
+3. Checking a spreadsheet for mistakes or repeated information can take around 15 minutes. This could also be automated because a program could search through the data and find these problems much faster.
+
+EXERCISE 5 
+
+home
+└── alice
+    └── projects
+        ├── q1_report
+        │   ├── data
+        │   │   └── sales.csv
+        │   └── scripts
+        │       └── summary.py
+        └── q2_report
+            └── data
+                └── sales.csv
+
+Relative path from the scripts folder to the sales.csv file in q2_report:
+
+../../q2_report/data/sales.csv
+/home/alice/projects/q1_report/data/sales.csv
+/home/alice/projects/q1_report/data
+/home/alice/projects/q1_report/scripts/summary.py
+/home/alice/projects/q2_report/data/ /home/alice/projects/q2_report/data/sales.csv
+
+EXERCISE 6 
+
+A. This is mainly a RAM problem because the unsaved changes were being held temporarily in RAM. When the laptop died, the information in RAM was lost because it had not been saved to storage.
+
+B. This is a storage problem because the CSV file may be missing, deleted, moved, or the file path may be incorrect.
+
+C. If the computer does not have enough available RAM, Python may run slowly because the system has to move data between RAM and storage. Reading a large 2 GB file from storage can also affect how quickly the program runs.
+
+SELF-ASSESSMENT QUESTIONS
+
+1. Before this module, how would you have explained what happens when you open an Excel file? How has your answer changed?
+
+Before this module, I thought that when I opened an Excel file, the computer just opened the file and let me make changes to it. Now I understand that the file is kept in storage, but when I open it, the computer uses RAM while I am working on it. 
+
+2. Which of the nine vocabulary terms from Exercise 3 are you least confident about? What would help you solidify that concept?
+
+The terms I am still a little confused about are path and interpreter. I think seeing more examples and using them while working with Python would help me understand them better. 
+
+3. The business discussion in Exercise 4 asked about tasks you could automate. What would you need to learn beyond this module to actually build that automation?
+
+I would need to learn more about how to use Python with Excel and how to make programs that can do tasks automatically. I would also need more practice writing code and working with data.
