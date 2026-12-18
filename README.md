@@ -1,9 +1,9 @@
-# Python for Business
+# Python & Financial Analytics Portfolio
 
-**Lucas Camargo Morschel** · Finance · University of South Florida  
+**Lucas Camargo Morschel** · Finance Student · University of South Florida  
 ISM 2411 · Fall 2026
 
-I use Python to explore how discounts affect profit, when an order needs approval and which sales account for most of a business’s revenue.
+A collection of Python projects exploring financial analysis, business automation, data-driven decision-making, and computational problem-solving.
 
 ## [Finance Capstone ↗](https://github.com/morschel7/ism2411-capstone-finance)
 
