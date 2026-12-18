@@ -6,7 +6,7 @@ I started by mapping file paths and identifying spreadsheet tasks I could automa
 | Module | Work |
 | --- | --- |
 | Lab 01 | [Computer fundamentals and spreadsheet automation](week01/) |
-| Lab 02 | Pending upload |
+| Lab 02 | [Running Python scripts and debugging file paths](week02/) |
 | Lab 03 | Pending upload |
 | Lab 04 | Pending upload |
 | Lab 05 | Pending upload |
