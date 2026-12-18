@@ -1,59 +1,30 @@
-# ism2411
-Python for Business — USF Fall 2026
+# Python for Business
 
-# ISM2411 — Python for Business
+**Lucas Camargo Morschel** · Finance · University of South Florida  
+ISM 2411 · Fall 2026
 
-**Name:** Lucas Camargo Morschel
+I use Python to explore how discounts affect profit, when an order needs approval and which sales account for most of a business’s revenue.
 
-**Semester:** Fall 2026
+## [Finance Capstone ↗](https://github.com/morschel7/ism2411-capstone-finance)
 
-**Instructor:** Markum Reed
+[Explore the final project](https://github.com/morschel7/ism2411-capstone-finance) · [Browse the labs](#labs)
 
-## About This Repo
+## Labs
 
-This repository contains my Python programming assignments for ISM2411 at the University of South Florida.
-
-Each folder contains work from a specific course module.
-
-## Modules
-
-- `week07/` — Functions, debugging, and Python calculations
-- Module 08 — Git and GitHub version control
-
-## How to Run
-
-Open a terminal in the repository folder and run:
-
-```bash
-python3 week07/functions.py
-```
-
-
-## Reflection
-
-### 1. Git Commit History
-
-My Git commit history:
-
-```
-b347983 add lab 8 reflection to README
-135940a add README with module listing and run instructions
-d054ee3 add module 7 functions lab
-ff58c21 add .gitignore for Python and OS files
-cfc0f91 Initial commit
-```
-
-I think my commit history shows that I work in an organized way and make changes step by step. Instead of uploading everything at once, I made separate commits for each part of the assignment. If an employer looked at my history, they would see that I document my progress and keep track of my work.
-
-### 2. How Git Changes My Workflow
-
-Before learning Git, I would just save my Python files in VS Code without keeping track of previous versions. Now I can make commits whenever I finish an important change, so if something goes wrong, I can go back to an earlier version. This makes me feel more comfortable making changes to my code because I know I won't lose my previous work.
-
-### 3. Additional .gitignore Entry
-
-I would add `.ipynb_checkpoints/` to my `.gitignore` because I will be using Jupyter notebooks in this class. Jupyter creates automatic checkpoint files, and I don't think those need to be uploaded to GitHub because they are just backup files.
-
-
-## AI Disclosure
-
-I used ChatGPT to help me understand the Git and GitHub setup process, troubleshoot terminal commands, and draft and format my README reflections.
+| Lab | Project |
+| :--- | :--- |
+| [Lab 01](labs/lab01/) | [Computer Fundamentals & File Paths](labs/lab01/) |
+| [Lab 02](labs/lab02/) | [Python Setup & Terminal Debugging](labs/lab02/) |
+| [Lab 03](labs/lab03/) | [Pricing & Gross Margin](labs/lab03/) |
+| [Lab 04](labs/lab04/) | [Discounts & Order Packing](labs/lab04/) |
+| [Lab 05](labs/lab05/) | [Conditional Pricing & Approvals](labs/lab05/) |
+| [Lab 06](labs/lab06/) | [Sales Analysis with Loops](labs/lab06/) |
+| [Lab 07](labs/lab07/) | [Functions & Sales Debugging](labs/lab07/) |
+| [Lab 08](labs/lab08/) | [Git & Version Control](labs/lab08/) |
+| [Lab 10](labs/lab10/) | [Inventory List Manager](labs/lab10/) |
+| [Lab 11](https://github.com/morschel7/ism2411-lab11) | [Customer Dictionary & Lookup ↗](https://github.com/morschel7/ism2411-lab11) |
+| [Lab 12](https://github.com/morschel7/ism2411-lab12) | [ism2411-lab12 ↗](https://github.com/morschel7/ism2411-lab12) |
+| [Lab 13](https://github.com/morschel7/ism2411-lab13) | [ism2411-lab13 ↗](https://github.com/morschel7/ism2411-lab13) |
+| [Lab 14](https://github.com/morschel7/ism2411-lab14) | [ism2411-lab14 ↗](https://github.com/morschel7/ism2411-lab14) |
+| [Lab 15](https://github.com/morschel7/ism2411-lab15) | [ism2411-lab15 ↗](https://github.com/morschel7/ism2411-lab15) |
+| **[Capstone](https://github.com/morschel7/ism2411-capstone-finance)** | **[Finance project ↗](https://github.com/morschel7/ism2411-capstone-finance)** |
