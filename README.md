@@ -92,17 +92,23 @@ As I progress through my undergraduate studies, I intend to expand this portfoli
 
 ---
 
+
 ## Connect With Me
 
-I am always interested in connecting with professionals, students, and researchers who share an interest in finance, technology, and financial markets.
+I am always interested in connecting with professionals, students, and researchers who share an interest in finance, global markets, technology, and quantitative analysis.
 
-I welcome opportunities to exchange ideas, collaborate on analytical projects, and further develop my technical and professional skills.
+I welcome opportunities to exchange ideas, collaborate on analytical projects, and explore internship and professional development opportunities within the financial services industry.
 
-- [GitHub](https://github.com/morschel7)
-- [Marketing & Creative Portfolio](https://lucasmorschelportfolio.my.canva.site/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Lucas%20Morschel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucasmorschel/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-morschel7-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/morschel7)
+
+[![Portfolio](https://img.shields.io/badge/Marketing-Portfolio-006747?style=for-the-badge&logo=canva&logoColor=white)](https://lucasmorschelportfolio.my.canva.site/)
 
 ---
 
-*Lucas Camargo Morschel | University of South Florida*
+**Lucas Camargo Morschel**  
+Finance | University of South Florida  
+Tampa, Florida, United States
 
 *This portfolio is continuously updated as I develop new analytical, financial, and programming skills.*
