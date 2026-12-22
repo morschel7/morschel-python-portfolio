@@ -1,9 +1,70 @@
 # Python & Financial Analytics Portfolio
 
-**Lucas Camargo Morschel** · Finance Student · University of South Florida  
-ISM 2411 · Fall 2026
+**Lucas Camargo Morschel**  
+Finance Student | University of South Florida  
+Tampa, Florida, United States
 
-A collection of Python projects exploring financial analysis, business automation, data-driven decision-making, and computational problem-solving.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+## About Me
+
+I am a Finance student at the University of South Florida with a strong interest in financial markets, global business, and the application of technology to financial decision-making.
+
+Originally from Brazil and currently pursuing my undergraduate education in the United States, I bring an international perspective to my academic and professional development. My interests lie at the intersection of finance, technology, and business strategy, particularly in how quantitative analysis and programming can support more informed financial decisions.
+
+Through Python, I am developing the technical foundation to analyze financial and operational data, automate repetitive processes, evaluate business performance, and communicate analytical findings effectively.
+
+## About This Portfolio
+
+This portfolio documents my progression from programming fundamentals to applied business and financial analytics. It brings together academic coursework, practical programming exercises, and a comprehensive finance capstone project developed during my first semester at the University of South Florida.
+
+The projects demonstrate how Python can be applied to business challenges involving revenue analysis, profitability, pricing strategies, customer management, inventory control, data processing, and financial reporting.
+
+Each project includes documented source code, methodological explanations, and practical applications, reflecting my commitment to analytical thinking, continuous improvement, and reproducible work.
+
+As I progress through my undergraduate studies, I intend to expand this portfolio through independent research and projects involving financial markets, investment analysis, corporate valuation, foreign exchange, and quantitative risk management.
+
+## Technical Competencies
+
+| Area | Skills & Applications |
+|------|----------------------|
+| **Financial Analytics** | Revenue analysis, profitability, gross margins, pricing strategies |
+| **Data Analysis** | Data cleaning, filtering, aggregation, transformation and interpretation |
+| **Business Automation** | Conditional logic, iterative processes and reusable functions |
+| **Data Visualization** | Financial charts, comparative analysis and trend identification |
+| **Programming** | Python, functions, loops, dictionaries, lists and debugging |
+| **Libraries** | Pandas, Matplotlib and Seaborn |
+| **Development Tools** | Git, GitHub, VS Code and Terminal |
+| **Data Management** | CSV processing, data validation and structured reporting |
+
+## Academic Background
+
+- **Institution:** University of South Florida
+- **Major:** Finance
+- **Course:** ISM 2411 — Python for Business
+- **Semester:** Fall 2026
+- **Programming Language:** Python 3
+
+## Professional Interests
+
+- Sales & Trading
+- Global Markets
+- Investment Research
+- Investment Banking
+- Sports Business Management
+- Product Marketing Manager
+- Financial Modeling & Valuation
+- Quantitative Finance
+- Financial Technology (FinTech)
+
+---
 
 ## [Finance Capstone ↗](https://github.com/morschel7/ism2411-capstone-finance)
 
@@ -28,3 +89,20 @@ A collection of Python projects exploring financial analysis, business automatio
 | [Lab 14](https://github.com/morschel7/ism2411-lab14) | [Sales Data Cleaning & Validation ↗](https://github.com/morschel7/ism2411-lab14) |
 | [Lab 15](https://github.com/morschel7/ism2411-lab15) | [Revenue Analysis & Data Visualization ↗](https://github.com/morschel7/ism2411-lab15) |
 | **[Capstone](https://github.com/morschel7/ism2411-capstone-finance)** | **[Finance project ↗](https://github.com/morschel7/ism2411-capstone-finance)** |
+
+---
+
+## Connect With Me
+
+I am always interested in connecting with professionals, students, and researchers who share an interest in finance, technology, and financial markets.
+
+I welcome opportunities to exchange ideas, collaborate on analytical projects, and further develop my technical and professional skills.
+
+- [GitHub](https://github.com/morschel7)
+- [Marketing & Creative Portfolio](https://lucasmorschelportfolio.my.canva.site/)
+
+---
+
+*Lucas Camargo Morschel | University of South Florida*
+
+*This portfolio is continuously updated as I develop new analytical, financial, and programming skills.*
