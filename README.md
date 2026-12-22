@@ -23,8 +23,8 @@ A collection of Python projects exploring financial analysis, business automatio
 | [Lab 08](labs/lab08/) | [Git & Version Control](labs/lab08/) |
 | [Lab 10](labs/lab10/) | [Inventory List Manager](labs/lab10/) |
 | [Lab 11](https://github.com/morschel7/ism2411-lab11) | [Customer Dictionary & Lookup ↗](https://github.com/morschel7/ism2411-lab11) |
-| [Lab 12](https://github.com/morschel7/ism2411-lab12) | [ism2411-lab12 ↗](https://github.com/morschel7/ism2411-lab12) |
-| [Lab 13](https://github.com/morschel7/ism2411-lab13) | [ism2411-lab13 ↗](https://github.com/morschel7/ism2411-lab13) |
-| [Lab 14](https://github.com/morschel7/ism2411-lab14) | [ism2411-lab14 ↗](https://github.com/morschel7/ism2411-lab14) |
-| [Lab 15](https://github.com/morschel7/ism2411-lab15) | [ism2411-lab15 ↗](https://github.com/morschel7/ism2411-lab15) |
+| [Lab 12](https://github.com/morschel7/ism2411-lab12) | [Sales CSV Processing & Reporting ↗](https://github.com/morschel7/ism2411-lab12) |
+| [Lab 13](https://github.com/morschel7/ism2411-lab13) | [Retail Sales Analysis with Pandas ↗](https://github.com/morschel7/ism2411-lab13) |
+| [Lab 14](https://github.com/morschel7/ism2411-lab14) | [Sales Data Cleaning & Validation ↗](https://github.com/morschel7/ism2411-lab14) |
+| [Lab 15](https://github.com/morschel7/ism2411-lab15) | [Revenue Analysis & Data Visualization ↗](https://github.com/morschel7/ism2411-lab15) |
 | **[Capstone](https://github.com/morschel7/ism2411-capstone-finance)** | **[Finance project ↗](https://github.com/morschel7/ism2411-capstone-finance)** |
