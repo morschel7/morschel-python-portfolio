@@ -81,11 +81,21 @@ A parking permit doesn’t guarantee a spot. I use a supply and demand diagram t
 
 ## Independent Financial Research
 
-### USD/BRL Exchange Rate Analysis · In progress
+### The Cost of Studying Abroad | USD/BRL, 2015–2025
 
-I charted 2,748 daily exchange rate observations from [Federal Reserve Economic Data (FRED)](https://fred.stlouisfed.org/series/DEXBZUS) covering 2015 through 2025. A 90-observation moving average helps distinguish longer trends from daily fluctuations.
+Would a Brazilian family spend fewer reais by buying dollars every month or by waiting until tuition was due?
 
-My next step is to calculate how the cost of a fixed U.S. tuition bill would have changed in Brazilian reais over that period.
+I used Python and pandas to analyze 2,748 daily [Federal Reserve exchange rates](https://fred.stlouisfed.org/series/DEXBZUS). For 20 hypothetical January and August deadlines from 2016 through 2025, I compared buying US$10,000 on the due date with buying the same amount over 3, 6 or 12 months.
+
+[Read the paper (PDF) →](https://github.com/morschel7/brl-usd-exchange-rate-analysis/blob/main/reports/USD-BRL-Research.pdf) · [Explore the research →](https://github.com/morschel7/brl-usd-exchange-rate-analysis) · [View Python code →](https://github.com/morschel7/brl-usd-exchange-rate-analysis/tree/main/src)
+
+![Brazilian reais per US dollar from 2015 to 2025, with a 90-observation moving average](https://raw.githubusercontent.com/morschel7/brl-usd-exchange-rate-analysis/main/charts/exchange_rate_history.png)
+
+**The same strategy had opposite results in consecutive semesters.** Buying dollars over 12 months would have saved R$6,506 in January 2016 and cost an extra R$4,455 in August.
+
+Across all 20 bills, the 12-month plan saved an average of **R$1,012 per bill**. Three deadlines accounted for 97% of net savings. Buying early left fewer dollars to purchase at the deadline, but it also meant paying more when the dollar later became cheaper.
+
+*The simulation excludes fees, taxes, exchange spreads and interest.*
 
 ## Python for Business
 
