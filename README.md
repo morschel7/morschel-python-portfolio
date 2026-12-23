@@ -1,3 +1,35 @@
+# Finance, Economics & Data Analytics Portfolio
+
+**Lucas Camargo Morschel**  
+Finance Student | Muma College of Business | University of South Florida
+
+---
+
+## About Me
+
+I am a Finance student at the University of South Florida with a strong interest in global markets, financial analytics, and economic research.
+
+Originally from Brazil and currently studying in the United States, I bring an international perspective to understanding financial markets, economic policy, and business decisions.
+
+This portfolio brings together my academic coursework, technical projects, and independent research. Through Python programming, financial analysis, and economic modeling, I explore how data and economic theory can be applied to real-world business and financial challenges.
+
+My long-term goal is to combine financial knowledge, quantitative skills, and an international perspective to pursue a career in global financial markets.
+
+---
+
+## Portfolio Navigation
+
+- [Academic Background](#academic-background)
+- [Relevant Coursework](#relevant-coursework)
+- [Technical Skills](#technical-skills)
+- [Finance Capstone Project](#finance-capstone-project)
+- [Applied Microeconomics](#applied-microeconomics)
+- [Independent Financial Research](#independent-financial-research)
+- [Python for Business — Labs](#python-for-business--labs)
+- [Connect With Me](#connect-with-me)
+
+---
+
 # Python & Financial Analytics Portfolio
 
 **Lucas Camargo Morschel**  
