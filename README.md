@@ -67,10 +67,24 @@ As I progress through my undergraduate studies, I intend to expand this portfoli
 ## Academic Background
 
 - **Institution:** University of South Florida
+- **College:** Muma College of Business
 - **Major:** Finance
-- **Course:** ISM 2411 — Python for Business
-- **Semester:** Fall 2026
-- **Programming Language:** Python 3
+- **Degree:** Bachelor of Science in Finance (In Progress)
+
+### Relevant Coursework
+
+| Course | Focus Areas |
+|---|---|
+| ISM 2411 — Python for Business | Programming, business automation, data analysis and visualization |
+| ECO 2023 — Principles of Microeconomics | Market efficiency, supply and demand, economic policy and resource allocation |
+
+### Technical Skills
+
+- **Programming:** Python 3
+- **Data Analysis:** Pandas, NumPy
+- **Data Visualization:** Matplotlib, Seaborn
+- **Development Tools:** Git, GitHub, VS Code
+- **Research:** Financial analysis, economic modeling and quantitative research
 
 ## Professional Interests
 
