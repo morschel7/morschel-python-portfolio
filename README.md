@@ -2,7 +2,7 @@
 
 **Lucas Camargo Morschel** · Finance student at the University of South Florida · Tampa, FL
 
-[Capstone](#finance-capstone) · [Economics](#applied-microeconomics) · [Research](#independent-financial-research) · [Labs](#python-for-business) · [Contact](#connect-with-me)
+[Capstone](#finance-capstone) · [Economics](#applied-microeconomics) · [Research](#independent-financial-research) · [Labs](#python-for-business) · [Interests](#professional-interests) · [Contact](#connect-with-me)
 
 ## About Me
 
