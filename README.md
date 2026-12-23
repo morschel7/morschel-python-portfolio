@@ -31,6 +31,20 @@ B.S. in Finance, in progress
 [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](labs/lab08/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/morschel7)
 
+## Professional Interests
+
+My professional interests span financial markets, quantitative analysis, and business strategy. I am particularly interested in understanding how economic developments, financial data, and technological innovation influence markets and business decisions.
+
+| Area | Interests |
+|---|---|
+| Financial Markets | Sales & Trading, Global Markets, Investment Research |
+| Corporate Finance | Investment Banking, Financial Modeling & Valuation |
+| Quantitative Finance | Financial Analytics, Quantitative Research, Risk Management |
+| Financial Technology | FinTech, Business Automation, Data Analytics |
+| Business & Strategy | Sports Business Management, Product Marketing |
+
+---
+
 | Area | Applications |
 | --- | --- |
 | Financial analysis | Gross margins, pricing, revenue and credit risk |
